@@ -1,0 +1,11 @@
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\bin\Debug\net8.0\Minesweeper.Logic.deps.json
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\bin\Debug\net8.0\Minesweeper.Logic.dll
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\bin\Debug\net8.0\Minesweeper.Logic.pdb
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\obj\Debug\net8.0\Minesweeper.Logic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\obj\Debug\net8.0\Minesweeper.Logic.AssemblyInfoInputs.cache
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\obj\Debug\net8.0\Minesweeper.Logic.AssemblyInfo.cs
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\obj\Debug\net8.0\Minesweeper.Logic.csproj.CoreCompileInputs.cache
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\obj\Debug\net8.0\Minesweeper.Logic.dll
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\obj\Debug\net8.0\refint\Minesweeper.Logic.dll
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\obj\Debug\net8.0\Minesweeper.Logic.pdb
+C:\Users\Kobury\source\repos\Minesweeper.Logic\Minesweeper.Logic\obj\Debug\net8.0\ref\Minesweeper.Logic.dll

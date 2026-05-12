@@ -1,0 +1,105 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0-windows7.0": {
+      "Minesweeper.Logic/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Minesweeper.Logic.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Minesweeper.Logic.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Minesweeper.Logic/1.0.0": {
+      "type": "project",
+      "path": "../Minesweeper.Logic/Minesweeper.Logic.csproj",
+      "msbuildProject": "../Minesweeper.Logic/Minesweeper.Logic.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0-windows7.0": [
+      "Minesweeper.Logic >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Kobury\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\Kobury\\source\\repos\\Minesweeper.Logic\\Minesweeper.UI\\Minesweeper.UI.csproj",
+      "projectName": "Minesweeper.UI",
+      "projectPath": "C:\\Users\\Kobury\\source\\repos\\Minesweeper.Logic\\Minesweeper.UI\\Minesweeper.UI.csproj",
+      "packagesPath": "C:\\Users\\Kobury\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Kobury\\source\\repos\\Minesweeper.Logic\\Minesweeper.UI\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\Kobury\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "projectReferences": {
+            "C:\\Users\\Kobury\\source\\repos\\Minesweeper.Logic\\Minesweeper.Logic\\Minesweeper.Logic.csproj": {
+              "projectPath": "C:\\Users\\Kobury\\source\\repos\\Minesweeper.Logic\\Minesweeper.Logic\\Minesweeper.Logic.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0-windows7.0": {
+        "targetAlias": "net8.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WindowsForms": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.311/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
